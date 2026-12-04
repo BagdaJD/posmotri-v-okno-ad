@@ -9,6 +9,9 @@ html {
 }
 
 .page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   inline-size: 1200px;
   block-size: 100%;
   margin: auto;
@@ -35,6 +38,65 @@ fieldset {
 ul,
 ol {
   list-style: none;
+}
+
+/* КОНТЕНТ */
+
+.content {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  inline-size: 1200px;
+}
+
+/* РЕЗУЛЬТАТ — левая колонка (видео + форма) */
+
+.result {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.result__video-container {
+  position: relative;
+}
+
+.result__video {
+  display: block;
+  inline-size: 690px;
+  block-size: 390px;
+  object-fit: cover;
+}
+
+.search-form {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.search-form__fieldset {
+  border: none;
+}
+
+/* ДЕТАЛИ — правая колонка (заголовок + карточки) */
+
+.content__details {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  flex-grow: 1;
+  min-inline-size: 0;
+  min-block-size: 0;
+  align-self: stretch;
+}
+
+.content__list-container {
+  position: relative;
+  block-size: 290px;
+  overflow-y: auto;
 }
 
 /* Кастомный скроллбар */
