@@ -55,17 +55,19 @@ ol {
 .result {
   display: flex;
   flex-direction: column;
-  gap: 30px;
 }
 
 .result__video-container {
   position: relative;
+  inline-size: 690px;
+  block-size: 390px;
+  margin-bottom: 30px;
 }
 
 .result__video {
   display: block;
-  inline-size: 690px;
-  block-size: 390px;
+  inline-size: 100%;
+  block-size: 100%;
   object-fit: cover;
 }
 
@@ -95,8 +97,36 @@ ol {
 
 .content__list-container {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
   block-size: 290px;
   overflow-y: auto;
+}
+
+.content__list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.content__video-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.content__video-card-thumbnail {
+  block-size: 140px;
+  min-inline-size: 230px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content__video-card-description-container {
+  flex-grow: 1;
+  min-inline-size: 0;
 }
 
 /* Кастомный скроллбар */
